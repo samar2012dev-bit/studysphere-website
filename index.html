@@ -6,19 +6,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0b0718">
   <meta name="description" content="StudySphere helps students focus, build study streaks and improve their learning journey.">
-
   <title>StudySphere — Your Universe of Learning</title>
 
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: Arial, sans-serif;
@@ -29,7 +22,7 @@
       isolation: isolate;
     }
 
-    /* PURPLE GALAXY BACKGROUND */
+    /* GALAXY BACKGROUND */
 
     .space-background {
       position: fixed;
@@ -51,7 +44,7 @@
       min-height: 450px;
       border-radius: 50%;
       filter: blur(90px);
-      opacity: 0.38;
+      opacity: .38;
       animation: nebulaMove 22s ease-in-out infinite alternate;
     }
 
@@ -74,7 +67,7 @@
       background: radial-gradient(circle, #a13bca, #54218c 40%, transparent 70%);
       top: 35%;
       left: 35%;
-      opacity: 0.16;
+      opacity: .16;
       animation-delay: -5s;
     }
 
@@ -90,14 +83,14 @@
         radial-gradient(1px 1px at 300px 280px, #c6a4ff 50%, transparent 100%),
         radial-gradient(1.5px 1.5px at 180px 350px, #fff 50%, transparent 100%);
       background-size: 350px 350px;
-      opacity: 0.55;
+      opacity: .55;
       animation: starsDrift 100s linear infinite;
     }
 
     .stars.second {
       background-size: 500px 500px;
       background-position: 100px 150px;
-      opacity: 0.35;
+      opacity: .35;
       animation-duration: 150s;
       animation-direction: reverse;
     }
@@ -123,12 +116,8 @@
     }
 
     @keyframes nebulaMove {
-      from {
-        transform: translate(0, 0) scale(1);
-      }
-      to {
-        transform: translate(12%, 10%) scale(1.25);
-      }
+      from { transform: translate(0, 0) scale(1); }
+      to { transform: translate(12%, 10%) scale(1.25); }
     }
 
     @keyframes starsDrift {
@@ -141,9 +130,7 @@
         opacity: 0;
         transform: translate(0, 0) rotate(-35deg);
       }
-      72% {
-        opacity: 1;
-      }
+      72% { opacity: 1; }
       82% {
         opacity: 0;
         transform: translate(-350px, 220px) rotate(-35deg);
@@ -157,8 +144,8 @@
       justify-content: space-between;
       align-items: center;
       padding: 22px 8%;
-      border-bottom: 1px solid rgba(190, 150, 255, 0.15);
-      background: rgba(10, 7, 25, 0.55);
+      border-bottom: 1px solid rgba(190,150,255,.15);
+      background: rgba(10,7,25,.55);
       backdrop-filter: blur(16px);
       position: relative;
       z-index: 2;
@@ -184,12 +171,10 @@
       text-decoration: none;
       margin-left: 22px;
       font-size: 14px;
-      transition: color 0.3s;
+      transition: color .3s;
     }
 
-    nav a:hover {
-      color: #c09aff;
-    }
+    nav a:hover { color: #c09aff; }
 
     /* HERO */
 
@@ -201,11 +186,7 @@
       align-items: center;
       text-align: center;
       padding: 70px 20px;
-      background: radial-gradient(
-        ellipse at 50% 45%,
-        rgba(113, 47, 190, 0.18),
-        transparent 65%
-      );
+      background: radial-gradient(ellipse at 50% 45%, rgba(113,47,190,.18), transparent 65%);
     }
 
     .star {
@@ -216,22 +197,17 @@
     }
 
     @keyframes starPulse {
-      50% {
-        transform: scale(1.12);
-        text-shadow: 0 0 40px #b77aff;
-      }
+      50% { transform: scale(1.12); text-shadow: 0 0 40px #b77aff; }
     }
 
     h1 {
       font-size: clamp(42px, 7vw, 72px);
       line-height: 1.1;
       margin: 15px 0;
-      text-shadow: 0 0 35px rgba(158, 100, 255, 0.2);
+      text-shadow: 0 0 35px rgba(158,100,255,.2);
     }
 
-    h1 span {
-      color: #b18aff;
-    }
+    h1 span { color: #b18aff; }
 
     .hero p {
       max-width: 580px;
@@ -240,27 +216,16 @@
       margin: 15px 0 30px;
     }
 
-    /* LETTER-BY-LETTER ANIMATION */
-
     .letter {
       display: inline-block;
       opacity: 0;
-      animation: letterFade 0.65s ease forwards;
+      animation: letterFade .65s ease forwards;
       animation-delay: calc(var(--i) * 45ms);
     }
 
     @keyframes letterFade {
-      from {
-        opacity: 0;
-        transform: translateY(18px);
-        filter: blur(5px);
-      }
-
-      to {
-        opacity: 1;
-        transform: translateY(0);
-        filter: blur(0);
-      }
+      from { opacity: 0; transform: translateY(18px); filter: blur(5px); }
+      to { opacity: 1; transform: translateY(0); filter: blur(0); }
     }
 
     /* BUTTONS */
@@ -274,13 +239,13 @@
       border-radius: 12px;
       text-decoration: none;
       font-weight: bold;
-      box-shadow: 0 0 25px rgba(145, 94, 255, 0.3);
-      transition: transform 0.3s, box-shadow 0.3s;
+      box-shadow: 0 0 25px rgba(145,94,255,.3);
+      transition: transform .3s, box-shadow .3s;
     }
 
     .button:hover {
       transform: translateY(-3px);
-      box-shadow: 0 0 35px rgba(145, 94, 255, 0.55);
+      box-shadow: 0 0 35px rgba(145,94,255,.55);
     }
 
     /* SECTIONS */
@@ -290,17 +255,11 @@
       text-align: center;
     }
 
-    section h2 {
-      font-size: 34px;
-      margin-bottom: 12px;
-    }
+    section h2 { font-size: 34px; margin-bottom: 12px; }
 
-    .subtitle {
-      color: #b0a6c8;
-      margin-bottom: 35px;
-    }
+    .subtitle { color: #b0a6c8; margin-bottom: 35px; }
 
-    /* 3D CURVED SCROLL EFFECT */
+    /* CURVED SCROLL REVEAL */
 
     .roll-section {
       opacity: 1;
@@ -310,32 +269,23 @@
 
     body.js-ready .roll-section {
       opacity: 0;
-      transform:
-        perspective(1200px)
-        rotateX(12deg)
-        translateY(65px)
-        scale(0.96);
+      transform: perspective(1200px) rotateX(12deg) translateY(65px) scale(.96);
       transform-origin: top center;
       border-radius: 28px;
       filter: blur(3px);
-
       transition:
-        opacity 0.9s ease,
+        opacity .9s ease,
         transform 1s cubic-bezier(.2,.75,.25,1),
-        filter 0.9s ease;
+        filter .9s ease;
     }
 
     body.js-ready .roll-section.is-visible {
       opacity: 1;
-      transform:
-        perspective(1200px)
-        rotateX(0deg)
-        translateY(0)
-        scale(1);
+      transform: perspective(1200px) rotateX(0deg) translateY(0) scale(1);
       filter: blur(0);
     }
 
-    /* FEATURE CARDS */
+    /* CLICKABLE FEATURE CARDS */
 
     .features {
       display: grid;
@@ -346,47 +296,202 @@
     }
 
     .card {
-      background: rgba(28, 20, 52, 0.66);
-      border: 1px solid rgba(174, 135, 255, 0.2);
+      width: 100%;
+      background: rgba(28,20,52,.66);
+      border: 1px solid rgba(174,135,255,.2);
       border-radius: 18px;
       padding: 28px 20px;
       text-align: left;
       backdrop-filter: blur(12px);
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
       transition:
-        transform 0.3s,
-        border-color 0.3s,
-        box-shadow 0.3s;
+        transform .35s ease,
+        border-color .35s ease,
+        box-shadow .35s ease,
+        background .35s ease;
     }
 
-    .card:hover {
-      transform: translateY(-6px);
-      border-color: rgba(181, 140, 255, 0.65);
-      box-shadow: 0 12px 35px rgba(98, 46, 170, 0.2);
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top left, rgba(165,111,255,.2), transparent 65%);
+      opacity: 0;
+      transition: opacity .35s;
+      pointer-events: none;
     }
+
+    .card:hover,
+    .card:focus-visible {
+      transform: translateY(-8px) scale(1.02);
+      border-color: rgba(181,140,255,.8);
+      background: rgba(44,29,78,.82);
+      box-shadow: 0 14px 40px rgba(120,65,210,.3), 0 0 20px rgba(160,110,255,.12);
+      outline: none;
+    }
+
+    .card:hover::before,
+    .card:focus-visible::before { opacity: 1; }
 
     .card .icon {
-      font-size: 32px;
+      display: inline-block;
+      font-size: 35px;
+      position: relative;
+      transition: transform .4s ease, filter .4s ease;
     }
 
-    .card h3 {
-      margin: 12px 0 7px;
+    .card:hover .icon {
+      transform: translateY(-4px) rotate(-8deg) scale(1.15);
+      filter: drop-shadow(0 0 12px rgba(190,145,255,.8));
     }
 
-    .card p {
-      color: #c0b7d5;
-      font-size: 14px;
+    .card h3 { margin: 12px 0 7px; position: relative; }
+    .card p { color: #c0b7d5; font-size: 14px; position: relative; }
+
+    .card-hint {
+      display: block;
+      color: #b99aff;
+      font-size: 12px;
+      margin-top: 15px;
+      opacity: .8;
+      position: relative;
     }
+
+    /* INFORMATION POP-UP */
+
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(5,3,15,.76);
+      backdrop-filter: blur(12px);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .3s ease, visibility .3s ease;
+    }
+
+    .modal.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .modal-panel {
+      width: min(100%, 540px);
+      max-height: min(85vh, 700px);
+      overflow-y: auto;
+      position: relative;
+      padding: 38px;
+      border-radius: 25px;
+      border: 1px solid rgba(190,150,255,.42);
+      background:
+        radial-gradient(ellipse at top left, rgba(133,75,210,.23), transparent 65%),
+        linear-gradient(145deg, rgba(31,22,57,.97), rgba(12,10,29,.98));
+      box-shadow: 0 25px 90px rgba(0,0,0,.55), 0 0 45px rgba(133,75,220,.22);
+      transform: perspective(1000px) rotateX(-10deg) translateY(35px) scale(.94);
+      opacity: 0;
+      transition: transform .45s cubic-bezier(.2,.8,.2,1), opacity .35s ease;
+    }
+
+    .modal.open .modal-panel {
+      transform: perspective(1000px) rotateX(0) translateY(0) scale(1);
+      opacity: 1;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 15px;
+      right: 17px;
+      width: 38px;
+      height: 38px;
+      border: 1px solid rgba(190,150,255,.25);
+      border-radius: 50%;
+      background: rgba(255,255,255,.07);
+      color: white;
+      font-size: 23px;
+      cursor: pointer;
+      transition: background .25s, transform .25s;
+    }
+
+    .modal-close:hover {
+      background: rgba(160,110,255,.3);
+      transform: rotate(90deg);
+    }
+
+    .modal-icon {
+      font-size: 55px;
+      margin-bottom: 12px;
+      display: inline-block;
+      filter: drop-shadow(0 0 15px rgba(180,130,255,.5));
+      animation: modalIconFloat 3s ease-in-out infinite;
+    }
+
+    @keyframes modalIconFloat {
+      50% { transform: translateY(-6px); }
+    }
+
+    .modal-panel h2 {
+      font-size: clamp(25px, 5vw, 34px);
+      margin-bottom: 10px;
+      text-align: left;
+    }
+
+    .modal-description {
+      color: #d0c6e5;
+      margin-bottom: 22px;
+      text-align: left;
+    }
+
+    .modal-panel h3 {
+      font-size: 16px;
+      color: #c4a6ff;
+      margin-bottom: 10px;
+      text-align: left;
+    }
+
+    .modal-benefits {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin-bottom: 25px;
+      text-align: left;
+    }
+
+    .modal-benefits li {
+      color: #e5ddf5;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(255,255,255,.045);
+      border: 1px solid rgba(190,150,255,.1);
+    }
+
+    .modal-benefits li::before {
+      content: "✦";
+      color: #b995ff;
+      margin-right: 10px;
+    }
+
+    .modal-note {
+      font-size: 12px;
+      color: #a99abb;
+      text-align: left;
+    }
+
+    body.modal-open { overflow: hidden; }
 
     /* PREMIUM */
 
     .premium {
-      background: linear-gradient(
-        120deg,
-        rgba(67, 35, 117, 0.48),
-        rgba(30, 48, 100, 0.42)
-      );
-      border-top: 1px solid rgba(180, 135, 255, 0.2);
-      border-bottom: 1px solid rgba(180, 135, 255, 0.2);
+      background: linear-gradient(120deg, rgba(67,35,117,.48), rgba(30,48,100,.42));
+      border-top: 1px solid rgba(180,135,255,.2);
+      border-bottom: 1px solid rgba(180,135,255,.2);
       backdrop-filter: blur(8px);
     }
 
@@ -397,49 +502,32 @@
       padding: 30px 15px;
       color: #a49ab9;
       font-size: 13px;
-      background: rgba(8, 6, 18, 0.45);
+      background: rgba(8,6,18,.45);
     }
 
     /* MOBILE */
 
     @media (max-width: 600px) {
-      header {
-        padding: 18px 5%;
-      }
-
-      nav a {
-        margin-left: 10px;
-        font-size: 12px;
-      }
-
-      .logo {
-        font-size: 20px;
-      }
-
-      .logo img {
-        width: 36px;
-        height: 36px;
-      }
-
-      section {
-        padding: 55px 6%;
-      }
-
-      .nebula {
-        filter: blur(65px);
-      }
+      header { padding: 18px 5%; }
+      nav a { margin-left: 10px; font-size: 12px; }
+      .logo { font-size: 20px; }
+      .logo img { width: 36px; height: 36px; }
+      section { padding: 55px 6%; }
+      .nebula { filter: blur(65px); }
+      .modal-panel { padding: 32px 23px; }
+      .card { padding: 24px 18px; }
     }
 
-    /* ACCESSIBILITY */
+    /* REDUCED MOTION */
 
     @media (prefers-reduced-motion: reduce) {
       *,
       *::before,
       *::after {
-        animation-duration: 0.01ms !important;
+        animation-duration: .01ms !important;
         animation-iteration-count: 1 !important;
         scroll-behavior: auto !important;
-        transition-duration: 0.01ms !important;
+        transition-duration: .01ms !important;
       }
 
       body.js-ready .roll-section {
@@ -453,7 +541,7 @@
 
 <body>
 
-  <!-- ANIMATED GALAXY -->
+  <!-- GALAXY BACKGROUND -->
   <div class="space-background" aria-hidden="true">
     <div class="nebula one"></div>
     <div class="nebula two"></div>
@@ -483,18 +571,14 @@
     <section class="hero">
       <div class="star">✦</div>
 
-      <h1>
-        Your Universe<br>of <span>Learning.</span>
-      </h1>
+      <h1>Your Universe<br>of <span>Learning.</span></h1>
 
       <p>
         Build better study habits, stay focused and make
         every learning session count with StudySphere.
       </p>
 
-      <a class="button" href="#features">
-        Explore StudySphere
-      </a>
+      <a class="button" href="#features">Explore StudySphere</a>
 
       <p style="font-size:12px; margin-top:18px;">
         Android download coming soon
@@ -504,52 +588,44 @@
     <!-- FEATURES -->
     <section id="features" class="roll-section">
       <h2>Everything in One Space</h2>
-
-      <p class="subtitle">
-        Tools to help you level up your learning journey.
-      </p>
+      <p class="subtitle">Tools to help you level up your learning journey.</p>
 
       <div class="features">
 
-        <div class="card">
-          <div class="icon">⏱️</div>
+        <button class="card" type="button" data-feature="focus" aria-haspopup="dialog">
+          <span class="icon">⏱️</span>
           <h3>Focus Timer</h3>
-          <p>
-            Organise your study sessions with a built-in Pomodoro timer.
-          </p>
-        </div>
+          <p>Organise your study sessions with a built-in Pomodoro timer.</p>
+          <span class="card-hint">Click to explore ↗</span>
+        </button>
 
-        <div class="card">
-          <div class="icon">🏆</div>
+        <button class="card" type="button" data-feature="ranks" aria-haspopup="dialog">
+          <span class="icon">🏆</span>
           <h3>Ranks & XP</h3>
-          <p>
-            Earn experience points and progress through study ranks.
-          </p>
-        </div>
+          <p>Earn experience points and progress through study ranks.</p>
+          <span class="card-hint">Click to explore ↗</span>
+        </button>
 
-        <div class="card">
-          <div class="icon">🔥</div>
+        <button class="card" type="button" data-feature="streaks" aria-haspopup="dialog">
+          <span class="icon">🔥</span>
           <h3>Study Streaks</h3>
-          <p>
-            Build consistency and keep track of your study journey.
-          </p>
-        </div>
+          <p>Build consistency and keep track of your study journey.</p>
+          <span class="card-hint">Click to explore ↗</span>
+        </button>
 
-        <div class="card">
-          <div class="icon">🎧</div>
+        <button class="card" type="button" data-feature="music" aria-haspopup="dialog">
+          <span class="icon">🎧</span>
           <h3>Study Music</h3>
-          <p>
-            Find music shortcuts to help create your focus atmosphere.
-          </p>
-        </div>
+          <p>Find music shortcuts to help create your focus atmosphere.</p>
+          <span class="card-hint">Click to explore ↗</span>
+        </button>
 
-        <div class="card">
-          <div class="icon">👤</div>
+        <button class="card" type="button" data-feature="profile" aria-haspopup="dialog">
+          <span class="icon">👤</span>
           <h3>Your Profile</h3>
-          <p>
-            Personalise your username, country and avatar.
-          </p>
-        </div>
+          <p>Personalise your username, country and avatar.</p>
+          <span class="card-hint">Click to explore ↗</span>
+        </button>
 
       </div>
     </section>
@@ -557,17 +633,34 @@
     <!-- PREMIUM -->
     <section class="premium roll-section" id="premium">
       <h2>Ready to Level Up?</h2>
-
-      <p class="subtitle">
-        StudySphere Premium is planned for a future update.
-      </p>
-
-      <a class="button" href="#features">
-        Discover the Features
-      </a>
+      <p class="subtitle">StudySphere Premium is planned for a future update.</p>
+      <a class="button" href="#features">Discover the Features</a>
     </section>
 
   </main>
+
+  <!-- FEATURE INFORMATION MODAL -->
+  <div class="modal" id="featureModal" aria-hidden="true">
+    <div
+      class="modal-panel"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+      aria-describedby="modalDescription"
+      tabindex="-1"
+    >
+      <button class="modal-close" type="button" aria-label="Close information">×</button>
+
+      <div class="modal-icon" id="modalIcon">⏱️</div>
+      <h2 id="modalTitle">Feature title</h2>
+      <p class="modal-description" id="modalDescription"></p>
+
+      <h3>What you can do</h3>
+      <ul class="modal-benefits" id="modalBenefits"></ul>
+
+      <p class="modal-note" id="modalNote"></p>
+    </div>
+  </div>
 
   <!-- FOOTER -->
   <footer>
@@ -576,9 +669,8 @@
     <p>© 2026 StudySphere. All rights reserved.</p>
   </footer>
 
-  <!-- ANIMATION SCRIPT -->
   <script>
-    // LETTER-BY-LETTER HEADING FADE
+    // LETTER-BY-LETTER HEADING ANIMATION
 
     const heading = document.querySelector(".hero h1");
     let letterIndex = 0;
@@ -589,22 +681,17 @@
 
         for (const character of node.textContent) {
           if (/\s/.test(character)) {
-            fragment.appendChild(
-              document.createTextNode(character)
-            );
+            fragment.appendChild(document.createTextNode(character));
           } else {
             const letter = document.createElement("span");
-
             letter.className = "letter";
             letter.style.setProperty("--i", letterIndex++);
             letter.textContent = character;
-
             fragment.appendChild(letter);
           }
         }
 
         node.replaceWith(fragment);
-
       } else if (
         node.nodeType === Node.ELEMENT_NODE &&
         node.tagName !== "BR"
@@ -613,38 +700,192 @@
       }
     }
 
-    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      splitLetters(heading);
-    }
-
-    // 3D CURVED SCROLL REVEAL
-
-    const sections = document.querySelectorAll(".roll-section");
     const reducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     ).matches;
 
+    if (!reducedMotion) {
+      splitLetters(heading);
+    }
+
+    // CURVED SCROLL REVEAL
+
+    const sections = document.querySelectorAll(".roll-section");
+
     if (!reducedMotion && "IntersectionObserver" in window) {
       document.body.classList.add("js-ready");
 
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            entry.target.classList.toggle(
-              "is-visible",
-              entry.isIntersecting
-            );
-          });
-        },
-        {
-          threshold: 0.12
-        }
-      );
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          entry.target.classList.toggle("is-visible", entry.isIntersecting);
+        });
+      }, { threshold: 0.12 });
 
-      sections.forEach((section) => {
-        observer.observe(section);
-      });
+      sections.forEach((section) => observer.observe(section));
     }
+
+    // FEATURE INFORMATION
+
+    const featureData = {
+      focus: {
+        icon: "⏱️",
+        title: "Focus Timer",
+        description:
+          "Turn your study time into focused progress. Use StudySphere's Pomodoro timer to organise study sessions and breaks.",
+        benefits: [
+          "Choose from different focus durations.",
+          "Use dedicated study and break sessions.",
+          "Earn XP when you complete focus sessions.",
+          "Build a more consistent study routine."
+        ],
+        note: "A focused session at a time. Your progress adds up."
+      },
+
+      ranks: {
+        icon: "🏆",
+        title: "Ranks & XP",
+        description:
+          "Every completed focus session brings you closer to your next rank. Collect XP and climb the StudySphere rank ladder.",
+        benefits: [
+          "Earn XP through completed study sessions.",
+          "Progress through Bronze, Silver, Gold and more.",
+          "Unlock new rank divisions as you advance.",
+          "See how far your learning journey has taken you."
+        ],
+        note: "Keep learning, keep earning, keep levelling up."
+      },
+
+      streaks: {
+        icon: "🔥",
+        title: "Study Streaks",
+        description:
+          "Build a study habit one day at a time. Your streak keeps track of consecutive days on which you complete a study session.",
+        benefits: [
+          "Track your consecutive study days.",
+          "Build a consistent learning routine.",
+          "Celebrate your personal milestones.",
+          "Keep your motivation going."
+        ],
+        note: "Consistency matters more than perfection."
+      },
+
+      music: {
+        icon: "🎧",
+        title: "Study Music",
+        description:
+          "Create your own focus atmosphere with quick access to music platforms for your study sessions.",
+        benefits: [
+          "Find shortcuts to music platforms.",
+          "Choose the soundtrack that suits your session.",
+          "Keep your study setup organised.",
+          "Return to your focus session when you're ready."
+        ],
+        note: "Your focus soundtrack is coming soon."
+      },
+
+      profile: {
+        icon: "👤",
+        title: "Your Profile",
+        description:
+          "Make StudySphere yours. Your profile brings your study identity and progress together in one place.",
+        benefits: [
+          "Choose your own username.",
+          "Select your country.",
+          "Personalise your avatar.",
+          "Keep your study identity in one place."
+        ],
+        note: "Your learning journey. Your identity."
+      }
+    };
+
+    const modal = document.getElementById("featureModal");
+    const modalPanel = modal.querySelector(".modal-panel");
+    const modalIcon = document.getElementById("modalIcon");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalDescription = document.getElementById("modalDescription");
+    const modalBenefits = document.getElementById("modalBenefits");
+    const modalNote = document.getElementById("modalNote");
+    const closeButton = modal.querySelector(".modal-close");
+
+    let lastFocusedCard = null;
+
+    function openFeature(featureKey, card) {
+      const feature = featureData[featureKey];
+      if (!feature) return;
+
+      lastFocusedCard = card;
+
+      modalIcon.textContent = feature.icon;
+      modalTitle.textContent = feature.title;
+      modalDescription.textContent = feature.description;
+      modalNote.textContent = feature.note;
+
+      modalBenefits.replaceChildren();
+
+      feature.benefits.forEach((benefit) => {
+        const item = document.createElement("li");
+        item.textContent = benefit;
+        modalBenefits.appendChild(item);
+      });
+
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.classList.add("modal-open");
+
+      closeButton.focus();
+    }
+
+    function closeFeature() {
+      if (!modal.classList.contains("open")) return;
+
+      modal.classList.remove("open");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("modal-open");
+
+      if (lastFocusedCard) {
+        lastFocusedCard.focus();
+      }
+    }
+
+    document.querySelectorAll("[data-feature]").forEach((card) => {
+      card.addEventListener("click", () => {
+        openFeature(card.dataset.feature, card);
+      });
+    });
+
+    closeButton.addEventListener("click", closeFeature);
+
+    // Close when the user clicks the dark backdrop.
+    modal.addEventListener("click", (event) => {
+      if (event.target === modal) closeFeature();
+    });
+
+    // Close with Escape.
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && modal.classList.contains("open")) {
+        closeFeature();
+      }
+    });
+
+    // Keep keyboard focus inside the open dialog.
+    modal.addEventListener("keydown", (event) => {
+      if (event.key !== "Tab" || !modal.classList.contains("open")) return;
+
+      const focusable = [...modalPanel.querySelectorAll(
+        'button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])'
+      )];
+
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
   </script>
 
 </body>
