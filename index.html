@@ -27,12 +27,19 @@
     }
 
     .logo {
-      font-size: 25px;
-      font-weight: 800;
-      color: white;
-    }
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 25px;
+  font-weight: 800;
+  color: white;
+}
 
-    .logo span { color: #a58aff; }
+.logo img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
 
     nav a {
       color: #c5c9dc;
@@ -152,7 +159,10 @@
 <body>
 
   <header>
-    <div class="logo">✦ Study<span>Sphere</span></div>
+    <div class="logo">
+  <img src="logo.jpeg" alt="StudySphere Logo">
+  StudySphere
+</div>
     <nav>
       <a href="#features">Features</a>
       <a href="#premium">Premium</a>
