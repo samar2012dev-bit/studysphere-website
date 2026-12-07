@@ -4,51 +4,193 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0b1020">
+  <meta name="theme-color" content="#0b0718">
   <meta name="description" content="StudySphere helps students focus, build study streaks and improve their learning journey.">
   <title>StudySphere — Your Universe of Learning</title>
 
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       font-family: Arial, sans-serif;
-      background: #0b1020;
+      background: #0b0718;
       color: #f4f5ff;
       line-height: 1.6;
+      overflow-x: hidden;
+      isolation: isolate;
     }
+
+    /* ANIMATED GALAXY BACKGROUND */
+
+    .space-background {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse at 20% 20%, #241044 0%, transparent 45%),
+        radial-gradient(ellipse at 80% 65%, #190d38 0%, transparent 48%),
+        #080613;
+    }
+
+    .nebula {
+      position: absolute;
+      width: 75vw;
+      height: 75vw;
+      min-width: 450px;
+      min-height: 450px;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: 0.38;
+      animation: nebulaMove 22s ease-in-out infinite alternate;
+    }
+
+    .nebula.one {
+      background: radial-gradient(circle, #7628c7, #411477 40%, transparent 70%);
+      top: -35%;
+      left: -25%;
+    }
+
+    .nebula.two {
+      background: radial-gradient(circle, #4e36bb, #28105c 45%, transparent 70%);
+      bottom: -45%;
+      right: -25%;
+      animation-delay: -10s;
+    }
+
+    .nebula.three {
+      width: 55vw;
+      height: 55vw;
+      background: radial-gradient(circle, #a13bca, #54218c 40%, transparent 70%);
+      top: 35%;
+      left: 35%;
+      opacity: 0.16;
+      animation-delay: -5s;
+    }
+
+    .stars {
+      position: absolute;
+      inset: -100%;
+      width: 300%;
+      height: 300%;
+      background-image:
+        radial-gradient(2px 2px at 40px 60px, #ffffff 50%, transparent 100%),
+        radial-gradient(1px 1px at 120px 180px, #d9c7ff 50%, transparent 100%),
+        radial-gradient(2px 2px at 250px 100px, #ffffff 50%, transparent 100%),
+        radial-gradient(1px 1px at 300px 280px, #c6a4ff 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 180px 350px, #ffffff 50%, transparent 100%);
+      background-size: 350px 350px;
+      opacity: 0.55;
+      animation: starsDrift 100s linear infinite;
+    }
+
+    .stars.second {
+      background-size: 500px 500px;
+      background-position: 100px 150px;
+      opacity: 0.35;
+      animation-duration: 150s;
+      animation-direction: reverse;
+    }
+
+    .shooting-star {
+      position: absolute;
+      top: 18%;
+      left: 75%;
+      width: 130px;
+      height: 2px;
+      opacity: 0;
+      background: linear-gradient(90deg, transparent, #d7baff, white);
+      transform: rotate(-35deg);
+      filter: drop-shadow(0 0 6px #b78cff);
+      animation: shootingStar 9s ease-in-out infinite;
+    }
+
+    .shooting-star.two {
+      top: 55%;
+      left: 15%;
+      animation-delay: 5s;
+      animation-duration: 12s;
+    }
+
+    @keyframes nebulaMove {
+      from {
+        transform: translate(0, 0) scale(1);
+      }
+      to {
+        transform: translate(12%, 10%) scale(1.25);
+      }
+    }
+
+    @keyframes starsDrift {
+      from { transform: translateY(0); }
+      to { transform: translateY(-350px); }
+    }
+
+    @keyframes shootingStar {
+      0%, 70%, 100% {
+        opacity: 0;
+        transform: translate(0, 0) rotate(-35deg);
+      }
+      72% {
+        opacity: 1;
+      }
+      82% {
+        opacity: 0;
+        transform: translate(-350px, 220px) rotate(-35deg);
+      }
+    }
+
+    /* HEADER */
 
     header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       padding: 22px 8%;
-      border-bottom: 1px solid #222b45;
+      border-bottom: 1px solid rgba(190, 150, 255, 0.15);
+      background: rgba(10, 7, 25, 0.55);
+      backdrop-filter: blur(16px);
+      position: relative;
+      z-index: 2;
     }
 
     .logo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 25px;
-  font-weight: 800;
-  color: white;
-}
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 25px;
+      font-weight: 800;
+      color: white;
+    }
 
-.logo img {
-  width: 42px;
-  height: 42px;
-  object-fit: contain;
-}
+    .logo img {
+      width: 42px;
+      height: 42px;
+      object-fit: contain;
+    }
 
     nav a {
-      color: #c5c9dc;
+      color: #d0c5e8;
       text-decoration: none;
       margin-left: 22px;
       font-size: 14px;
+      transition: color 0.3s;
     }
 
-    nav a:hover { color: #a58aff; }
+    nav a:hover {
+      color: #c09aff;
+    }
+
+    /* HERO */
 
     .hero {
       min-height: 570px;
@@ -58,41 +200,64 @@
       align-items: center;
       text-align: center;
       padding: 70px 20px;
-      background:
-        radial-gradient(ellipse at 50% 40%, #34216c 0%, transparent 60%);
+      background: radial-gradient(
+        ellipse at 50% 45%,
+        rgba(113, 47, 190, 0.18),
+        transparent 65%
+      );
     }
 
     .star {
-      color: #b9a5ff;
+      color: #c9aaff;
       font-size: 65px;
+      text-shadow: 0 0 25px #9a55ff;
+      animation: starPulse 3s ease-in-out infinite;
+    }
+
+    @keyframes starPulse {
+      50% {
+        transform: scale(1.12);
+        text-shadow: 0 0 40px #b77aff;
+      }
     }
 
     h1 {
       font-size: clamp(42px, 7vw, 72px);
       line-height: 1.1;
       margin: 15px 0;
+      text-shadow: 0 0 35px rgba(158, 100, 255, 0.2);
     }
 
-    h1 span { color: #a58aff; }
+    h1 span {
+      color: #b18aff;
+    }
 
     .hero p {
       max-width: 580px;
-      color: #b7bfd5;
+      color: #c4bbd9;
       font-size: 18px;
       margin: 15px 0 30px;
     }
 
     .button {
       display: inline-block;
-      background: linear-gradient(100deg, #9275ff, #4d9eff);
+      background: linear-gradient(100deg, #9275ff, #6947d9, #4d9eff);
+      background-size: 200% 200%;
       color: white;
       padding: 14px 28px;
       border-radius: 12px;
       text-decoration: none;
       font-weight: bold;
+      box-shadow: 0 0 25px rgba(145, 94, 255, 0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
     }
 
-    .button:hover { opacity: .88; }
+    .button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 35px rgba(145, 94, 255, 0.55);
+    }
+
+    /* SECTIONS */
 
     section {
       padding: 75px 8%;
@@ -105,7 +270,7 @@
     }
 
     .subtitle {
-      color: #9aa6c2;
+      color: #b0a6c8;
       margin-bottom: 35px;
     }
 
@@ -118,51 +283,119 @@
     }
 
     .card {
-      background: #171f35;
-      border: 1px solid #293451;
+      background: rgba(28, 20, 52, 0.66);
+      border: 1px solid rgba(174, 135, 255, 0.2);
       border-radius: 18px;
       padding: 28px 20px;
       text-align: left;
+      backdrop-filter: blur(12px);
+      transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
     }
 
-    .card .icon { font-size: 32px; }
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(181, 140, 255, 0.65);
+      box-shadow: 0 12px 35px rgba(98, 46, 170, 0.2);
+    }
 
-    .card h3 { margin: 12px 0 7px; }
+    .card .icon {
+      font-size: 32px;
+    }
+
+    .card h3 {
+      margin: 12px 0 7px;
+    }
 
     .card p {
-      color: #aab4ce;
+      color: #c0b7d5;
       font-size: 14px;
     }
 
+    /* PREMIUM */
+
     .premium {
-      background: linear-gradient(120deg, #21194a, #142b4c);
-      border-top: 1px solid #39315f;
-      border-bottom: 1px solid #39315f;
+      background: linear-gradient(
+        120deg,
+        rgba(67, 35, 117, 0.48),
+        rgba(30, 48, 100, 0.42)
+      );
+      border-top: 1px solid rgba(180, 135, 255, 0.2);
+      border-bottom: 1px solid rgba(180, 135, 255, 0.2);
+      backdrop-filter: blur(8px);
     }
 
     footer {
       text-align: center;
       padding: 30px 15px;
-      color: #8995b1;
+      color: #a49ab9;
       font-size: 13px;
+      background: rgba(8, 6, 18, 0.45);
     }
 
+    /* MOBILE */
+
     @media (max-width: 600px) {
-      header { padding: 18px 5%; }
-      nav a { margin-left: 10px; font-size: 12px; }
-      .logo { font-size: 20px; }
-      section { padding: 55px 6%; }
+      header {
+        padding: 18px 5%;
+      }
+
+      nav a {
+        margin-left: 10px;
+        font-size: 12px;
+      }
+
+      .logo {
+        font-size: 20px;
+      }
+
+      .logo img {
+        width: 36px;
+        height: 36px;
+      }
+
+      section {
+        padding: 55px 6%;
+      }
+
+      .nebula {
+        filter: blur(65px);
+      }
+    }
+
+    /* ACCESSIBILITY */
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
     }
   </style>
 </head>
 
 <body>
 
+  <!-- SPACE BACKGROUND -->
+  <div class="space-background" aria-hidden="true">
+    <div class="nebula one"></div>
+    <div class="nebula two"></div>
+    <div class="nebula three"></div>
+    <div class="stars"></div>
+    <div class="stars second"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star two"></div>
+  </div>
+
   <header>
     <div class="logo">
-  <img src="StudySphere_logo.jpeg" alt="StudySphere Logo">
-  StudySphere
-</div>
+      <img src="StudySphere_logo.jpeg" alt="StudySphere Logo">
+      StudySphere
+    </div>
+
     <nav>
       <a href="#features">Features</a>
       <a href="#premium">Premium</a>
@@ -172,12 +405,16 @@
   <main>
     <section class="hero">
       <div class="star">✦</div>
+
       <h1>Your Universe<br>of <span>Learning.</span></h1>
+
       <p>
         Build better study habits, stay focused and make
         every learning session count with StudySphere.
       </p>
+
       <a class="button" href="#features">Explore StudySphere</a>
+
       <p style="font-size:12px; margin-top:18px;">
         Android download coming soon
       </p>
@@ -185,9 +422,12 @@
 
     <section id="features">
       <h2>Everything in One Space</h2>
-      <p class="subtitle">Tools to help you level up your learning journey.</p>
+      <p class="subtitle">
+        Tools to help you level up your learning journey.
+      </p>
 
       <div class="features">
+
         <div class="card">
           <div class="icon">⏱️</div>
           <h3>Focus Timer</h3>
@@ -217,14 +457,17 @@
           <h3>Your Profile</h3>
           <p>Personalise your username, country and avatar.</p>
         </div>
+
       </div>
     </section>
 
     <section class="premium" id="premium">
       <h2>Ready to Level Up?</h2>
+
       <p class="subtitle">
         StudySphere Premium is planned for a future update.
       </p>
+
       <a class="button" href="#features">Discover the Features</a>
     </section>
   </main>
