@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="StudySphere helps students focus, build study streaks and improve their learning journey.">
+  <title>StudySphere — Your Universe of Learning</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1020;
+      color: #f4f5ff;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 8%;
+      border-bottom: 1px solid #222b45;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 800;
+      color: white;
+    }
+
+    .logo span { color: #a58aff; }
+
+    nav a {
+      color: #c5c9dc;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: #a58aff; }
+
+    .hero {
+      min-height: 570px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 70px 20px;
+      background:
+        radial-gradient(ellipse at 50% 40%, #34216c 0%, transparent 60%);
+    }
+
+    .star {
+      color: #b9a5ff;
+      font-size: 65px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 72px);
+      line-height: 1.1;
+      margin: 15px 0;
+    }
+
+    h1 span { color: #a58aff; }
+
+    .hero p {
+      max-width: 580px;
+      color: #b7bfd5;
+      font-size: 18px;
+      margin: 15px 0 30px;
+    }
+
+    .button {
+      display: inline-block;
+      background: linear-gradient(100deg, #9275ff, #4d9eff);
+      color: white;
+      padding: 14px 28px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .button:hover { opacity: .88; }
+
+    section {
+      padding: 75px 8%;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 34px;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      color: #9aa6c2;
+      margin-bottom: 35px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+      max-width: 1050px;
+      margin: auto;
+    }
+
+    .card {
+      background: #171f35;
+      border: 1px solid #293451;
+      border-radius: 18px;
+      padding: 28px 20px;
+      text-align: left;
+    }
+
+    .card .icon { font-size: 32px; }
+
+    .card h3 { margin: 12px 0 7px; }
+
+    .card p {
+      color: #aab4ce;
+      font-size: 14px;
+    }
+
+    .premium {
+      background: linear-gradient(120deg, #21194a, #142b4c);
+      border-top: 1px solid #39315f;
+      border-bottom: 1px solid #39315f;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      color: #8995b1;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 18px 5%; }
+      nav a { margin-left: 10px; font-size: 12px; }
+      .logo { font-size: 20px; }
+      section { padding: 55px 6%; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">✦ Study<span>Sphere</span></div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#premium">Premium</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="star">✦</div>
+      <h1>Your Universe<br>of <span>Learning.</span></h1>
+      <p>
+        Build better study habits, stay focused and make
+        every learning session count with StudySphere.
+      </p>
+      <a class="button" href="#features">Explore StudySphere</a>
+      <p style="font-size:12px; margin-top:18px;">
+        Android download coming soon
+      </p>
+    </section>
+
+    <section id="features">
+      <h2>Everything in One Space</h2>
+      <p class="subtitle">Tools to help you level up your learning journey.</p>
+
+      <div class="features">
+        <div class="card">
+          <div class="icon">⏱️</div>
+          <h3>Focus Timer</h3>
+          <p>Organise your study sessions with a built-in Pomodoro timer.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🏆</div>
+          <h3>Ranks & XP</h3>
+          <p>Earn experience points and progress through study ranks.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🔥</div>
+          <h3>Study Streaks</h3>
+          <p>Build consistency and keep track of your study journey.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🎧</div>
+          <h3>Study Music</h3>
+          <p>Find music shortcuts to help create your focus atmosphere.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">👤</div>
+          <h3>Your Profile</h3>
+          <p>Personalise your username, country and avatar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="premium" id="premium">
+      <h2>Ready to Level Up?</h2>
+      <p class="subtitle">
+        StudySphere Premium is planned for a future update.
+      </p>
+      <a class="button" href="#features">Discover the Features</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>✦ StudySphere</p>
+    <p>Focus. Compete. Improve.</p>
+    <p>© 2026 StudySphere. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
